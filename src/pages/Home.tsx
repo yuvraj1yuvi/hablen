@@ -80,9 +80,9 @@ const Home: React.FC = () => {
                 <Link to="/products" className="btn btn-primary">SHOP NOW</Link>
               </div>
             </div>
-            <div className="hero-image">
-              <img src='pump1.png'/>
-            </div>
+                          <div className="hero-image">
+                <img src='pump1.png' alt="Centrifugal Pump" />
+              </div>
           </div>
           <div className="hero-sidebar">
             <div className="sidebar-card top-brands">
